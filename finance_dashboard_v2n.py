@@ -18,6 +18,14 @@ ISA_BALANCE_GBP = 10_000.00
 REVOLUT_BALANCE_GBP = 10_000.00
 GBP_BRL_FALLBACK = 6.90
 WEALTH_TRACKING_START = pd.Timestamp("2026-09-01")
+SUGGESTED_FIXED_CATEGORIES = [
+    "Aluguel",
+    "Academia",
+    "Celular",
+    "Internet",
+    "Home Box",
+    "TV",
+]
 
 
 st.set_page_config(page_title="Financas pessoais v2", page_icon="GBP", layout="wide")
@@ -372,9 +380,128 @@ def render_overview(
     st.plotly_chart(fig, width="stretch")
 
 
-def render_transactions(
-    movements: pd.DataFrame, period_movements: pd.DataFrame, comparison: pd.DataFrame
+def classify_costs(movements: pd.DataFrame, fixed_categories: list[str]) -> pd.DataFrame:
+    classified = movements.copy()
+    classified["Tipo de gasto"] = np.where(
+        classified["Categoria"].isin(fixed_categories), "Fixo", "Variavel"
+    )
+    return classified
+
+
+def render_fixed_variable_analysis(
+    period_movements: pd.DataFrame,
+    history_movements: pd.DataFrame,
+    fixed_categories: list[str],
 ) -> None:
+    st.subheader("Fixos e variaveis")
+    selected = classify_costs(period_movements, fixed_categories)
+    history = classify_costs(history_movements, fixed_categories)
+    period_total = selected["Gasto"].sum()
+    period_by_type = selected.groupby("Tipo de gasto", as_index=False)["Gasto"].sum()
+    period_by_type["Participacao"] = np.where(
+        period_total > 0, period_by_type["Gasto"] / period_total * 100, 0
+    )
+    values_by_type = period_by_type.set_index("Tipo de gasto")["Gasto"]
+    fixed_total = values_by_type.get("Fixo", 0.0)
+    variable_total = values_by_type.get("Variavel", 0.0)
+
+    c1, c2, c3, c4 = st.columns(4)
+    c1.metric("Gastos fixos", money(fixed_total))
+    c2.metric("Participacao dos fixos", percent(fixed_total / period_total * 100 if period_total else 0))
+    c3.metric("Gastos variaveis", money(variable_total))
+    c4.metric("Participacao dos variaveis", percent(variable_total / period_total * 100 if period_total else 0))
+
+    monthly_by_type = history.groupby(["Month", "Tipo de gasto"], as_index=False)["Gasto"].sum()
+    monthly_by_type["Mes"] = monthly_by_type["Month"].map(month_name)
+    monthly_wide = (
+        monthly_by_type.pivot(index="Month", columns="Tipo de gasto", values="Gasto")
+        .fillna(0.0)
+    )
+    stability_rows = []
+    for cost_type in ["Fixo", "Variavel"]:
+        values = monthly_wide[cost_type] if cost_type in monthly_wide else pd.Series(dtype=float)
+        average = values.mean() if not values.empty else 0.0
+        standard_deviation = values.std(ddof=0) if not values.empty else 0.0
+        stability_rows.append(
+            {
+                "Tipo": cost_type,
+                "Gasto no periodo": values_by_type.get(cost_type, 0.0),
+                "Participacao": values_by_type.get(cost_type, 0.0) / period_total * 100 if period_total else 0.0,
+                "Media mensal": average,
+                "Desvio mensal": standard_deviation,
+                "Flutuacao": standard_deviation / average * 100 if average else np.nan,
+            }
+        )
+
+    left, right = st.columns([1, 1.4])
+    with left:
+        fig = px.pie(
+            period_by_type,
+            names="Tipo de gasto",
+            values="Gasto",
+            hole=0.55,
+            title="Participacao no periodo (GBP)",
+            color="Tipo de gasto",
+            color_discrete_map={"Fixo": "#4c78a8", "Variavel": "#d95f02"},
+        )
+        fig.update_layout(template="plotly_white", height=350)
+        st.plotly_chart(fig, width="stretch")
+    with right:
+        fig = px.bar(
+            monthly_by_type,
+            x="Mes",
+            y="Gasto",
+            color="Tipo de gasto",
+            barmode="stack",
+            labels={"Mes": "Mes", "Gasto": "GBP", "Tipo de gasto": ""},
+            title="Evolucao mensal de fixos e variaveis (GBP)",
+            color_discrete_map={"Fixo": "#4c78a8", "Variavel": "#d95f02"},
+        )
+        fig.update_layout(template="plotly_white", height=350)
+        st.plotly_chart(fig, width="stretch")
+
+    st.markdown("#### Participacao e flutuacao")
+    stability = pd.DataFrame(stability_rows)
+    st.dataframe(
+        stability.style.format(
+            {
+                "Gasto no periodo": "GBP {:,.0f}",
+                "Participacao": "{:.1f}%",
+                "Media mensal": "GBP {:,.0f}",
+                "Desvio mensal": "GBP {:,.0f}",
+                "Flutuacao": "{:.1f}%",
+            }
+        ),
+        width="stretch",
+        hide_index=True,
+    )
+
+    category_detail = (
+        selected.groupby(["Tipo de gasto", "Categoria"], as_index=False)["Gasto"]
+        .sum()
+        .sort_values(["Tipo de gasto", "Gasto"], ascending=[True, False])
+    )
+    category_detail["Participacao no tipo"] = category_detail["Gasto"] / category_detail.groupby(
+        "Tipo de gasto"
+    )["Gasto"].transform("sum") * 100
+    st.dataframe(
+        category_detail.style.format(
+            {"Gasto": "GBP {:,.0f}", "Participacao no tipo": "{:.1f}%"}
+        ),
+        width="stretch",
+        hide_index=True,
+    )
+
+
+def render_transactions(
+    movements: pd.DataFrame,
+    period_movements: pd.DataFrame,
+    history_movements: pd.DataFrame,
+    comparison: pd.DataFrame,
+    fixed_categories: list[str],
+) -> None:
+    render_fixed_variable_analysis(period_movements, history_movements, fixed_categories)
+    st.divider()
     st.subheader("Transacoes por categoria")
     categories = sorted(period_movements["Categoria"].unique())
     default_category_index = categories.index("Restaurante") if "Restaurante" in categories else 0
@@ -794,12 +921,23 @@ def main() -> None:
         key=comparison_key,
         help="Define a partir de qual mes os blocos anteriores entram na comparacao.",
     )
+    available_categories = sorted(movements["Categoria"].unique())
+    default_fixed_categories = [
+        category for category in SUGGESTED_FIXED_CATEGORIES if category in available_categories
+    ]
+    fixed_categories = st.sidebar.multiselect(
+        "Categorias tratadas como fixas",
+        options=available_categories,
+        default=default_fixed_categories,
+        help="Sugestao baseada na recorrencia de 2026. Ajuste conforme seus contratos e assinaturas.",
+    )
     period_start = selected_months[0]
     period_end = selected_months[-1] + pd.offsets.MonthEnd(1)
     period_movements = movements[movements["Date"].between(period_start, period_end)]
     period_payslips = payslips[payslips["Date"].between(period_start, period_end)]
     period_monthly = monthly[monthly["Month"].isin(selected_months)]
     history_monthly = monthly[monthly["Month"].between(comparison_start, selected_months[-1])]
+    history_movements = movements[movements["Month"].between(comparison_start, selected_months[-1])]
     comparison = build_comparison_periods(monthly, selected_months, comparison_start)
     category_benchmark = build_category_benchmark(movements, comparison)
     gbp_brl_rate, rate_date, is_fallback_rate = load_gbp_brl_rate()
@@ -818,7 +956,13 @@ def main() -> None:
             period_label,
         )
     with transactions_tab:
-        render_transactions(movements, period_movements, comparison)
+        render_transactions(
+            movements,
+            period_movements,
+            history_movements,
+            comparison,
+            fixed_categories,
+        )
     with comparison_tab:
         render_comparison(comparison, len(selected_months))
     with income_tab:
