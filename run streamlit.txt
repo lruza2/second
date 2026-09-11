@@ -1,3 +1,7 @@
 cd /workspaces/second
 python3 -m pip install -r requirements_dashboard.txt
 python3 -m streamlit run finance_dashboard.py
+
+
+python3 -m pip install -r requirements_dashboard.txt
+python3 -m streamlit run finance_dashboard_v2n.py --server.port 8502
