@@ -1,0 +1,1 @@
+"""Parsers that transform Android UI XML into structured records."""

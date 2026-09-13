@@ -1,0 +1,1 @@
+"""Collectors for Playtomic activity types."""

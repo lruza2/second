@@ -1,6 +1,8 @@
 # Python environment for test.ipynb
 # Recommended Python version: 3.12
 
+Appium-Python-Client>=6.0.0
+selenium>=4.0.0
 pandas>=2.2.0
 numpy>=1.26.0
 openpyxl>=3.1.0
