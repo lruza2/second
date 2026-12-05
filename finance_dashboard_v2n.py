@@ -249,7 +249,7 @@ def build_category_benchmark(movements: pd.DataFrame, comparison: pd.DataFrame) 
 
 
 def render_savings_tracking(history_monthly: pd.DataFrame, period_length: int) -> None:
-    monthly_goal = 2_000
+    monthly_goal = 1_500
     average_balance = history_monthly["Saldo"].mean()
     gap = average_balance - monthly_goal
 
@@ -273,7 +273,7 @@ def render_savings_tracking(history_monthly: pd.DataFrame, period_length: int) -
         title="Saldo mensal versus meta de economia (GBP)",
         color_discrete_sequence=["#4c78a8"],
     )
-    fig.add_hline(y=monthly_goal, line_dash="dash", line_color="#d95f02", annotation_text="Meta: 2,000")
+    fig.add_hline(y=monthly_goal, line_dash="dash", line_color="#d95f02", annotation_text="Meta: 1,500")
     fig.update_layout(template="plotly_white", height=340)
     st.plotly_chart(fig, width="stretch")
 

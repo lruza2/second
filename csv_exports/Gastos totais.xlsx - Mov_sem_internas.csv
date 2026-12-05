@@ -1738,3 +1738,299 @@ Date,Month,Description,Amount,Direction,Categoria,TxnType,Source,mes,year
 2026-08-31,2026-08,Amazon,-16.48,DEBIT,Amazon,Card Payment,Revolut,8,
 2026-08-31,2026-08,Amazon,-30.7,DEBIT,Amazon,Card Payment,Revolut,8,
 2026-08-31,2026-08,Sainsbury's,-12.3,DEBIT,Mercado,Card Payment,Revolut,8,
+2026-10-01,2026-10,Sainsbury's,-4.39,DEBIT,Mercado,Card Payment,Revolut,10,2026
+2026-10-01,2026-10,Waitrose,-5.0,DEBIT,Mercado,Card Payment,Revolut,10,2026
+2026-10-01,2026-10,Transport for London,-6.1,DEBIT,Transporte,Card Payment,Revolut,10,2026
+2026-10-01,2026-10,The Salad Kitchen,-11.75,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-01,2026-10,Transfer to Ligia Meire Cipriano Santos,-40.0,DEBIT,Dinheiro enviado (outra pessoa),Transfer,Revolut,10,2026
+2026-10-01,2026-10,Lb Southwark,-200.0,DEBIT,Casa,Transfer,Revolut,10,2026
+2026-10-02,2026-10,Transfer from MICHELE MESSINA,22.46,CREDIT,Casa,Transfer,Revolut,10,2026
+2026-10-02,2026-10,Padium,-5.0,DEBIT,Padel,Card Payment,Revolut,10,2026
+2026-10-02,2026-10,Transport for London,-8.45,DEBIT,Transporte,Card Payment,Revolut,10,2026
+2026-10-02,2026-10,Pret A Manger,-12.15,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-03,2026-10,Sainsbury's,-2.0,DEBIT,Mercado,Card Payment,Revolut,10,2026
+2026-10-03,2026-10,Sainsbury's,-3.25,DEBIT,Mercado,Card Payment,Revolut,10,2026
+2026-10-03,2026-10,Transport for London,-5.35,DEBIT,Transporte,Card Payment,Revolut,10,2026
+2026-10-03,2026-10,EP CUTS,-16.0,DEBIT,Cabelo,Card Payment,Revolut,10,2026
+2026-10-03,2026-10,Uber Eats,-17.85,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-03,2026-10,Apple,-39.99,DEBIT,TV,Card Payment,Revolut,10,2026
+2026-10-04,2026-10,Just Arrived,-2.29,DEBIT,Outros,Card Payment,Revolut,10,2026
+2026-10-04,2026-10,Tio Bigotes,-3.52,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-04,2026-10,Just Arrived,-6.19,DEBIT,Outros,Card Payment,Revolut,10,2026
+2026-10-04,2026-10,Pret A Manger,-12.1,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-04,2026-10,Uber,-16.93,DEBIT,Uber,Card Payment,Revolut,10,2026
+2026-10-04,2026-10,Voxi,-20.0,DEBIT,Celular,Card Payment,Revolut,10,2026
+2026-10-04,2026-10,Transport for London,-20.05,DEBIT,Transporte,Card Payment,Revolut,10,2026
+2026-10-04,2026-10,Resferper67 Unip,-18.98,DEBIT,Outros,Card Payment,Revolut,10,2026
+2026-10-04,2026-10,Change Group,-150.0,DEBIT,Outros,Card Payment,Revolut,10,2026
+2026-10-04,2026-10,Escola Surf Baleal,-232.19,DEBIT,Viagem,Card Payment,Revolut,10,2026
+2026-10-05,2026-10,Apple,39.99,CREDIT,TV,Card Refund,Revolut,10,2026
+2026-10-05,2026-10,Super Baleal,-0.42,DEBIT,Mercado,Card Payment,Revolut,10,2026
+2026-10-05,2026-10,Super Baleal Amanhecer,-1.1,DEBIT,Mercado,Card Payment,Revolut,10,2026
+2026-10-05,2026-10,Café Central Food & Drinks,-4.24,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-05,2026-10,Super Baleal,-6.4,DEBIT,Mercado,Card Payment,Revolut,10,2026
+2026-10-05,2026-10,Apple,-7.99,DEBIT,TV,Card Payment,Revolut,10,2026
+2026-10-05,2026-10,Super Lagido,-7.19,DEBIT,Mercado,Card Payment,Revolut,10,2026
+2026-10-05,2026-10,Super Lagido,-9.47,DEBIT,Mercado,Card Payment,Revolut,10,2026
+2026-10-05,2026-10,Super Baleal Amanhecer,-10.08,DEBIT,Mercado,Card Payment,Revolut,10,2026
+2026-10-05,2026-10,Tugo's,-19.07,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-05,2026-10,Super Baleal Amanhecer,-39.47,DEBIT,Mercado,Card Payment,Revolut,10,2026
+2026-10-06,2026-10,Metro de Lisboa,-1.63,DEBIT,Transporte,Card Payment,Revolut,10,2026
+2026-10-06,2026-10,Super Lagido,-9.38,DEBIT,Mercado,Card Payment,Revolut,10,2026
+2026-10-06,2026-10,O Pecado,-13.22,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-06,2026-10,Super Lagido,-16.27,DEBIT,Mercado,Card Payment,Revolut,10,2026
+2026-10-08,2026-10,The Base Café,-2.54,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-08,2026-10,The Base Café,-2.54,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-08,2026-10,Amazon Prime,-8.99,DEBIT,TV,Card Payment,Revolut,10,2026
+2026-10-08,2026-10,Capinha d'Óbidos,-14.07,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-09,2026-10,Brilhantes Desafios,-2.97,DEBIT,Outros,Card Payment,Revolut,10,2026
+2026-10-09,2026-10,Danau Beach Bar,-4.24,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-09,2026-10,Apple,-16.99,DEBIT,TV,Card Payment,Revolut,10,2026
+2026-10-09,2026-10,Tugo's,-15.25,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-09,2026-10,Super Lagido,-16.44,DEBIT,Mercado,Card Payment,Revolut,10,2026
+2026-10-09,2026-10,Super Lagido,-30.81,DEBIT,Mercado,Card Payment,Revolut,10,2026
+2026-10-10,2026-10,The Base Café,-2.54,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-10,2026-10,Uber,-3.37,DEBIT,Uber,Card Payment,Revolut,10,2026
+2026-10-10,2026-10,Fiera,-4.24,DEBIT,Outros,Card Payment,Revolut,10,2026
+2026-10-10,2026-10,By Norte Cervejaria,-24.74,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-11,2026-10,Servicos Municipalizad,-4.25,DEBIT,Casa,Card Payment,Revolut,10,2026
+2026-10-11,2026-10,Hotel Praia,-5.94,DEBIT,Viagem,Card Payment,Revolut,10,2026
+2026-10-11,2026-10,Pastelaria Av,-6.19,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-11,2026-10,Rest Zulla,-10.61,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-11,2026-10,Baleal Surf Ranch,-17.82,DEBIT,Viagem,Card Payment,Revolut,10,2026
+2026-10-11,2026-10,Uber,-18.64,DEBIT,Uber,Card Payment,Revolut,10,2026
+2026-10-11,2026-10,A Deriva,-38.01,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-11,2026-10,Baleal Surf Ranch,-39.88,DEBIT,Viagem,Card Payment,Revolut,10,2026
+2026-10-12,2026-10,A Super 2000,-1.1,DEBIT,Mercado,Card Payment,Revolut,10,2026
+2026-10-12,2026-10,Ingrediente,-5.1,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-12,2026-10,Farmácia Barreiros,-11.13,DEBIT,Farmácia,Card Payment,Revolut,10,2026
+2026-10-12,2026-10,Tgs Barber,-11.86,DEBIT,Cabelo,Card Payment,Revolut,10,2026
+2026-10-12,2026-10,Apple,-31.99,DEBIT,TV,Card Payment,Revolut,10,2026
+2026-10-12,2026-10,Apple,-49.99,DEBIT,TV,Card Payment,Revolut,10,2026
+2026-10-12,2026-10,Lusiadas Norte,-77.12,DEBIT,Consulta,Card Payment,Revolut,10,2026
+2026-10-12,2026-10,Lusíadas,-101.69,DEBIT,Consulta,Card Payment,Revolut,10,2026
+2026-10-13,2026-10,Livraria Lello,-2.71,DEBIT,Ingresso,Card Payment,Revolut,10,2026
+2026-10-13,2026-10,Conga,-3.39,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-13,2026-10,Talho Do Toninho,-4.24,DEBIT,Mercado,Card Payment,Revolut,10,2026
+2026-10-13,2026-10,Tavi,-31.1,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-13,2026-10,Caves Cálem,-47.46,DEBIT,Ingresso,Card Payment,Revolut,10,2026
+2026-10-13,2026-10,O Tosco,-44.07,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-14,2026-10,Multimarca Aeroporto,-1.57,DEBIT,Viagem,Card Payment,Revolut,10,2026
+2026-10-14,2026-10,Uber,-9.29,DEBIT,Uber,Card Payment,Revolut,10,2026
+2026-10-14,2026-10,areas,-9.75,DEBIT,Viagem,Card Payment,Revolut,10,2026
+2026-10-14,2026-10,Farmacia Sao Roque,-8.9,DEBIT,Farmácia,Card Payment,Revolut,10,2026
+2026-10-14,2026-10,Ale-Hop,-15.26,DEBIT,Amazon,Card Payment,Revolut,10,2026
+2026-10-14,2026-10,Caffriccio,-25.76,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-15,2026-10,Azores Surf Center,-39.51,DEBIT,Viagem,Card Payment,Revolut,10,2026
+2026-10-16,2026-10,Restaurante da Associacao Agricola de Sao Miguel,-14.41,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-16,2026-10,Terra Nostra Garden Hotel,-28.81,DEBIT,Viagem,Card Payment,Revolut,10,2026
+2026-10-17,2026-10,São Nicolau,-1.53,DEBIT,Outros,Card Payment,Revolut,10,2026
+2026-10-17,2026-10,P Alma Sushi,-47.88,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-17,2026-10,Pizzaria Solemio,-48.81,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-18,2026-10,Apple,-0.99,DEBIT,TV,Card Payment,Revolut,10,2026
+2026-10-18,2026-10,Multimarca Aeroporto,-6.53,DEBIT,Viagem,Card Payment,Revolut,10,2026
+2026-10-18,2026-10,Zelia Travassos E Fi,-11.86,DEBIT,Outros,Card Payment,Revolut,10,2026
+2026-10-18,2026-10,Pa Covada,-52.37,DEBIT,Outros,Card Payment,Revolut,10,2026
+2026-10-18,2026-10,Ana Beatriz Almeida,-65.25,DEBIT,Outros,Card Payment,Revolut,10,2026
+2026-10-18,2026-10,To Paola Ruza santos,-169.49,DEBIT,Dinheiro enviado,Transfer,Revolut,10,2026
+2026-10-19,2026-10,Voxi,-20.0,DEBIT,Celular,Card Payment,Revolut,10,2026
+2026-10-19,2026-10,Cervejaria Eduardo,-61.53,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-20,2026-10,Metro de Lisboa,-1.63,DEBIT,Transporte,Card Payment,Revolut,10,2026
+2026-10-20,2026-10,Sala Eclipse,-5.08,DEBIT,Ingresso,Card Payment,Revolut,10,2026
+2026-10-20,2026-10,Calle 365,-5.93,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-20,2026-10,McDonald's,-10.43,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-20,2026-10,Papizza,-10.85,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-20,2026-10,Calle 365,-12.29,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-20,2026-10,Voxi,-15.0,DEBIT,Celular,Card Payment,Revolut,10,2026
+2026-10-20,2026-10,Apple,-24.99,DEBIT,TV,Card Payment,Revolut,10,2026
+2026-10-20,2026-10,Apple,-24.99,DEBIT,TV,Card Payment,Revolut,10,2026
+2026-10-20,2026-10,Apple,-49.99,DEBIT,TV,Card Payment,Revolut,10,2026
+2026-10-20,2026-10,Sakurahouse,-43.56,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-20,2026-10,CompraEntradas,-455.0,DEBIT,Ingresso,Card Payment,Revolut,10,2026
+2026-10-21,2026-10,Farmacia Cuchilleros,-2.91,DEBIT,Farmácia,Card Payment,Revolut,10,2026
+2026-10-21,2026-10,Metro de Lisboa,-3.25,DEBIT,Transporte,Card Payment,Revolut,10,2026
+2026-10-21,2026-10,Metro de Madrid,-3.81,DEBIT,Transporte,Card Payment,Revolut,10,2026
+2026-10-21,2026-10,GREEK and SHOP,-12.88,DEBIT,Mercado,Card Payment,Revolut,10,2026
+2026-10-21,2026-10,Shawarma Alnabil,-19.32,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-21,2026-10,La Taberna de Peñalver,-59.32,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-22,2026-10,Legends International,-9.32,DEBIT,Ingresso,Card Payment,Revolut,10,2026
+2026-10-22,2026-10,Makan,-12.71,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-22,2026-10,Decoam Sdad Coop 980,-12.71,DEBIT,Outros,Card Payment,Revolut,10,2026
+2026-10-23,2026-10,Metro de Madrid,-1.26,DEBIT,Transporte,Card Payment,Revolut,10,2026
+2026-10-23,2026-10,Metro de Madrid,-1.27,DEBIT,Transporte,Card Payment,Revolut,10,2026
+2026-10-23,2026-10,100 Montaditos,-2.11,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-23,2026-10,100 Montaditos,-8.15,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-23,2026-10,100 Montaditos,-7.03,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-23,2026-10,Uber,-16.9,DEBIT,Uber,Card Payment,Revolut,10,2026
+2026-10-23,2026-10,Imateo,-18.56,DEBIT,Outros,Card Payment,Revolut,10,2026
+2026-10-23,2026-10,Uber,-18.6,DEBIT,Uber,Card Payment,Revolut,10,2026
+2026-10-23,2026-10,SUMO,-27.54,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-23,2026-10,Cash withdrawal at La Caixa    9737,-158.47,DEBIT,Outros,ATM,Revolut,10,2026
+2026-10-24,2026-10,Mercadona,-2.19,DEBIT,Mercado,Card Payment,Revolut,10,2026
+2026-10-24,2026-10,Farmacia Jaime Rodríguez Sánchez,-32.6,DEBIT,Farmácia,Card Payment,Revolut,10,2026
+2026-10-25,2026-10,Mavigok Restaurante,-3.37,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-25,2026-10,Bareto,-8.15,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-26,2026-10,Amazon,-4.93,DEBIT,Amazon,Card Payment,Revolut,10,2026
+2026-10-26,2026-10,EasyJet,-5.75,DEBIT,Viagem,Card Payment,Revolut,10,2026
+2026-10-26,2026-10,Transport for London,-6.0,DEBIT,Transporte,Card Payment,Revolut,10,2026
+2026-10-26,2026-10,Samsung,-9.99,DEBIT,TV,Card Payment,Revolut,10,2026
+2026-10-26,2026-10,Amazon,-9.99,DEBIT,Amazon,Card Payment,Revolut,10,2026
+2026-10-26,2026-10,Uber Eats,-14.6,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-26,2026-10,Sainsbury's,-14.6,DEBIT,Mercado,Card Payment,Revolut,10,2026
+2026-10-26,2026-10,Transport for London,-15.25,DEBIT,Transporte,Card Payment,Revolut,10,2026
+2026-10-26,2026-10,London Doctors Clinic,-20.0,DEBIT,Consulta,Card Payment,Revolut,10,2026
+2026-10-26,2026-10,Uber,-20.12,DEBIT,Uber,Card Payment,Revolut,10,2026
+2026-10-26,2026-10,Clynxx,-29.04,DEBIT,Ingresso,Card Payment,Revolut,10,2026
+2026-10-26,2026-10,Amazon,-53.46,DEBIT,Amazon,Card Payment,Revolut,10,2026
+2026-10-26,2026-10,Sông Quê Phở Bar,-56.0,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-27,2026-10,itsu,-1.99,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-27,2026-10,Pret A Manger,-5.6,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-27,2026-10,Transport for London,-6.2,DEBIT,Transporte,Card Payment,Revolut,10,2026
+2026-10-28,2026-10,Boots,-0.95,DEBIT,Farmácia,Card Payment,Revolut,10,2026
+2026-10-28,2026-10,Pret A Manger,-5.6,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-28,2026-10,Transport for London,-6.1,DEBIT,Transporte,Card Payment,Revolut,10,2026
+2026-10-28,2026-10,Indochine,-11.75,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-28,2026-10,Boots,-41.78,DEBIT,Farmácia,Card Payment,Revolut,10,2026
+2026-10-29,2026-10,Payment from VITESSE PSP DERDENGELDEN STICHTING,139.92,CREDIT,Outros,Topup,Revolut,10,2026
+2026-10-29,2026-10,Transport for London,-3.0,DEBIT,Transporte,Card Payment,Revolut,10,2026
+2026-10-29,2026-10,Sainsbury's,-3.49,DEBIT,Mercado,Card Payment,Revolut,10,2026
+2026-10-29,2026-10,Pret A Manger,-5.6,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-29,2026-10,itsu,-8.59,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-30,2026-10,Amazon,-3.99,DEBIT,Amazon,Card Payment,Revolut,10,2026
+2026-10-30,2026-10,Transport for London,-6.2,DEBIT,Transporte,Card Payment,Revolut,10,2026
+2026-10-30,2026-10,Amazon,-6.59,DEBIT,Amazon,Card Payment,Revolut,10,2026
+2026-10-30,2026-10,itsu,-12.94,DEBIT,Restaurante,Card Payment,Revolut,10,2026
+2026-10-30,2026-10,Amazon,-16.99,DEBIT,Amazon,Card Payment,Revolut,10,2026
+2026-10-30,2026-10,Amazon,-25.99,DEBIT,Amazon,Card Payment,Revolut,10,2026
+2026-10-30,2026-10,To Michele Messina,-1598.0,DEBIT,Aluguel,Transfer,Revolut,10,2026
+2026-10-31,2026-10,Transport for London,-1.75,DEBIT,Transporte,Card Payment,Revolut,10,2026
+2026-10-31,2026-10,Sainsbury's,-13.38,DEBIT,Mercado,Card Payment,Revolut,10,2026
+2026-10-31,2026-10,Amazon,-36.77,DEBIT,Amazon,Card Payment,Revolut,10,2026
+2026-11-01,2026-11,Transport for London,-2.2,DEBIT,Transporte,Card Payment,Revolut,11,2026
+2026-11-01,2026-11,Sainsbury's,-9.15,DEBIT,Mercado,Card Payment,Revolut,11,2026
+2026-11-01,2026-11,Ar Accessories,-20.0,DEBIT,Amazon,Card Payment,Revolut,11,2026
+2026-11-01,2026-11,Sainsbury's,-24.25,DEBIT,Mercado,Card Payment,Revolut,11,2026
+2026-11-01,2026-11,Amazon,-29.99,DEBIT,Amazon,Card Payment,Revolut,11,2026
+2026-11-02,2026-11,Transport for London,-1.75,DEBIT,Transporte,Card Payment,Revolut,11,2026
+2026-11-02,2026-11,Livelyhood,-51.76,DEBIT,Restaurante,Card Payment,Revolut,11,2026
+2026-11-02,2026-11,Lb Southwark,-200.0,DEBIT,Casa,Transfer,Revolut,11,2026
+2026-11-03,2026-11,Transfer from MICHELE MESSINA,30.03,CREDIT,Casa,Transfer,Revolut,11,2026
+2026-11-03,2026-11,Pret A Manger,-5.6,DEBIT,Restaurante,Card Payment,Revolut,11,2026
+2026-11-03,2026-11,Amazon,-6.0,DEBIT,Amazon,Card Payment,Revolut,11,2026
+2026-11-03,2026-11,Transport for London,-6.2,DEBIT,Transporte,Card Payment,Revolut,11,2026
+2026-11-03,2026-11,Sainsbury's,-7.1,DEBIT,Mercado,Card Payment,Revolut,11,2026
+2026-11-03,2026-11,itsu,-10.25,DEBIT,Restaurante,Card Payment,Revolut,11,2026
+2026-11-03,2026-11,London Doctors Clinic,-17.49,DEBIT,Consulta,Card Payment,Revolut,11,2026
+2026-11-03,2026-11,London Doctors Clinic,-20.0,DEBIT,Consulta,Card Payment,Revolut,11,2026
+2026-11-04,2026-11,Amazon,6.59,CREDIT,Amazon,Card Refund,Revolut,11,2026
+2026-11-04,2026-11,Sainsbury's,-2.24,DEBIT,Mercado,Card Payment,Revolut,11,2026
+2026-11-04,2026-11,Transport for London,-3.1,DEBIT,Transporte,Card Payment,Revolut,11,2026
+2026-11-04,2026-11,Pret A Manger,-5.6,DEBIT,Restaurante,Card Payment,Revolut,11,2026
+2026-11-04,2026-11,Farmer J,-12.5,DEBIT,Restaurante,Card Payment,Revolut,11,2026
+2026-11-04,2026-11,To Thalita Reis Verlindo,-73.5,DEBIT,Limpeza,Transfer,Revolut,11,2026
+2026-11-05,2026-11,Sainsbury's,-17.3,DEBIT,Mercado,Card Payment,Revolut,11,2026
+2026-11-06,2026-11,Pret A Manger,-5.6,DEBIT,Restaurante,Card Payment,Revolut,11,2026
+2026-11-06,2026-11,Sainsbury's,-6.3,DEBIT,Mercado,Card Payment,Revolut,11,2026
+2026-11-06,2026-11,Post Office,-11.35,DEBIT,Outros,Card Payment,Revolut,11,2026
+2026-11-06,2026-11,Khanom Krok,-17.0,DEBIT,Restaurante,Card Payment,Revolut,11,2026
+2026-11-06,2026-11,To John Adenitire,-45.0,DEBIT,Dinheiro enviado,Transfer,Revolut,11,2026
+2026-11-07,2026-11,Sainsbury's,-3.4,DEBIT,Mercado,Card Payment,Revolut,11,2026
+2026-11-07,2026-11,Transport for London,-6.0,DEBIT,Transporte,Card Payment,Revolut,11,2026
+2026-11-07,2026-11,Post Office,-10.35,DEBIT,Outros,Card Payment,Revolut,11,2026
+2026-11-07,2026-11,Shuk;,-11.75,DEBIT,Restaurante,Card Payment,Revolut,11,2026
+2026-11-07,2026-11,Turnips Borough,-14.0,DEBIT,Mercado,Card Payment,Revolut,11,2026
+2026-11-07,2026-11,Cash withdrawal at Barclays,-100.0,DEBIT,Outros,ATM,Revolut,11,2026
+2026-11-08,2026-11,Amazon,-0.13,DEBIT,Amazon,Card Payment,Revolut,11,2026
+2026-11-08,2026-11,Rowans bowling,-2.0,DEBIT,Ingresso,Card Payment,Revolut,11,2026
+2026-11-08,2026-11,Apple,-2.61,DEBIT,TV,Card Payment,Revolut,11,2026
+2026-11-08,2026-11,Transport for London,-3.1,DEBIT,Transporte,Card Payment,Revolut,11,2026
+2026-11-08,2026-11,Amazon Prime,-8.99,DEBIT,TV,Card Payment,Revolut,11,2026
+2026-11-08,2026-11,Rowans bowling,-10.0,DEBIT,Ingresso,Card Payment,Revolut,11,2026
+2026-11-08,2026-11,The Twelve Pins,-16.25,DEBIT,Restaurante,Card Payment,Revolut,11,2026
+2026-11-08,2026-11,TENMARU,-30.4,DEBIT,Restaurante,Card Payment,Revolut,11,2026
+2026-11-09,2026-11,Transport for London,-1.85,DEBIT,Transporte,Card Payment,Revolut,11,2026
+2026-11-09,2026-11,collective,-13.0,DEBIT,Restaurante,Card Payment,Revolut,11,2026
+2026-11-09,2026-11,Apple,-16.99,DEBIT,TV,Card Payment,Revolut,11,2026
+2026-11-09,2026-11,Uber,-20.96,DEBIT,Uber,Card Payment,Revolut,11,2026
+2026-11-09,2026-11,The Hub,-27.45,DEBIT,Restaurante,Card Payment,Revolut,11,2026
+2026-11-10,2026-11,Sainsbury's,-6.1,DEBIT,Mercado,Card Payment,Revolut,11,2026
+2026-11-10,2026-11,Transport for London,-8.9,DEBIT,Transporte,Card Payment,Revolut,11,2026
+2026-11-10,2026-11,itsu,-11.74,DEBIT,Restaurante,Card Payment,Revolut,11,2026
+2026-11-11,2026-11,Transport for London,-3.1,DEBIT,Transporte,Card Payment,Revolut,11,2026
+2026-11-11,2026-11,Pret A Manger,-5.6,DEBIT,Restaurante,Card Payment,Revolut,11,2026
+2026-11-11,2026-11,Birleys Cannon Street,-6.45,DEBIT,Restaurante,Card Payment,Revolut,11,2026
+2026-11-11,2026-11,Chai Guys,-7.9,DEBIT,Restaurante,Card Payment,Revolut,11,2026
+2026-11-11,2026-11,Sainsbury's,-8.48,DEBIT,Mercado,Card Payment,Revolut,11,2026
+2026-11-11,2026-11,Vue,-13.99,DEBIT,Ingresso,Card Payment,Revolut,11,2026
+2026-11-12,2026-11,Transport for London,-3.0,DEBIT,Transporte,Card Payment,Revolut,11,2026
+2026-11-12,2026-11,Sainsbury's,-6.63,DEBIT,Mercado,Card Payment,Revolut,11,2026
+2026-11-12,2026-11,Paypal Fen Noodles Lt,-11.6,DEBIT,Restaurante,Card Payment,Revolut,11,2026
+2026-11-13,2026-11,Transport for London,-6.1,DEBIT,Transporte,Card Payment,Revolut,11,2026
+2026-11-13,2026-11,itsu,-9.73,DEBIT,Restaurante,Card Payment,Revolut,11,2026
+2026-11-13,2026-11,Vue,-18.99,DEBIT,Ingresso,Card Payment,Revolut,11,2026
+2026-11-13,2026-11,Amazon,-22.39,DEBIT,Amazon,Card Payment,Revolut,11,2026
+2026-11-14,2026-11,N1bar,-5.0,DEBIT,Restaurante,Card Payment,Revolut,11,2026
+2026-11-14,2026-11,Leadbelly's Bar & Kitchen,-5.92,DEBIT,Restaurante,Card Payment,Revolut,11,2026
+2026-11-14,2026-11,Leadbelly's Bar & Kitchen,-5.92,DEBIT,Restaurante,Card Payment,Revolut,11,2026
+2026-11-14,2026-11,Transfer to VILMAR RIBEIRO MACHADO JUNIOR,-6.0,DEBIT,Dinheiro enviado,Transfer,Revolut,11,2026
+2026-11-14,2026-11,Transport for London,-6.8,DEBIT,Transporte,Card Payment,Revolut,11,2026
+2026-11-14,2026-11,Leadbelly's Bar & Kitchen,-10.87,DEBIT,Restaurante,Card Payment,Revolut,11,2026
+2026-11-14,2026-11,Sainsbury's,-18.99,DEBIT,Mercado,Card Payment,Revolut,11,2026
+2026-11-15,2026-11,Transport for London,-1.85,DEBIT,Transporte,Card Payment,Revolut,11,2026
+2026-11-15,2026-11,Yami Arepas Y,-9.5,DEBIT,Restaurante,Card Payment,Revolut,11,2026
+2026-11-15,2026-11,Amazon,-9.99,DEBIT,Amazon,Card Payment,Revolut,11,2026
+2026-11-15,2026-11,Quinoa Food,-12.5,DEBIT,Restaurante,Card Payment,Revolut,11,2026
+2026-11-15,2026-11,Sainsbury's,-14.33,DEBIT,Mercado,Card Payment,Revolut,11,2026
+2026-11-16,2026-11,Transport for London,-6.8,DEBIT,Transporte,Card Payment,Revolut,11,2026
+2026-11-16,2026-11,Mahdis Plants And Flow,-40.0,DEBIT,Casa,Card Payment,Revolut,11,2026
+2026-11-17,2026-11,Transport for London,-6.1,DEBIT,Transporte,Card Payment,Revolut,11,2026
+2026-11-17,2026-11,Sainsbury's,-16.14,DEBIT,Mercado,Card Payment,Revolut,11,2026
+2026-11-18,2026-11,Pret A Manger,-5.6,DEBIT,Restaurante,Card Payment,Revolut,11,2026
+2026-11-18,2026-11,Sainsbury's,-7.69,DEBIT,Mercado,Card Payment,Revolut,11,2026
+2026-11-18,2026-11,The Black Pig,-14.0,DEBIT,Restaurante,Card Payment,Revolut,11,2026
+2026-11-18,2026-11,Voxi,-20.0,DEBIT,Celular,Card Payment,Revolut,11,2026
+2026-11-18,2026-11,EasyJet,-250.48,DEBIT,Viagem,Card Payment,Revolut,11,2026
+2026-11-19,2026-11,itsu,-2.49,DEBIT,Restaurante,Card Payment,Revolut,11,2026
+2026-11-19,2026-11,Nh City Fwc,-35.32,DEBIT,Viagem,Card Payment,Revolut,11,2026
+2026-11-19,2026-11,To Thalita Reis Verlindo,-60.0,DEBIT,Limpeza,Transfer,Revolut,11,2026
+2026-11-20,2026-11,Transport for London,-6.1,DEBIT,Transporte,Card Payment,Revolut,11,2026
+2026-11-20,2026-11,Sainsbury's,-10.96,DEBIT,Mercado,Card Payment,Revolut,11,2026
+2026-11-20,2026-11,MoMo's Ladbroke Grove,-10.98,DEBIT,Restaurante,Card Payment,Revolut,11,2026
+2026-11-21,2026-11,Sainsbury's,-7.43,DEBIT,Mercado,Card Payment,Revolut,11,2026
+2026-11-21,2026-11,Uber Eats,-9.78,DEBIT,Restaurante,Card Payment,Revolut,11,2026
+2026-11-21,2026-11,To Claudia Bernal Lopez,-10.0,DEBIT,Dinheiro enviado,Transfer,Revolut,11,2026
+2026-11-22,2026-11,Sainsbury's,-7.5,DEBIT,Mercado,Card Payment,Revolut,11,2026
+2026-11-22,2026-11,Uber Eats,-16.49,DEBIT,Restaurante,Card Payment,Revolut,11,2026
+2026-11-23,2026-11,Uber Eats,-15.89,DEBIT,Restaurante,Card Payment,Revolut,11,2026
+2026-11-23,2026-11,EP CUTS,-16.0,DEBIT,Cabelo,Card Payment,Revolut,11,2026
+2026-11-23,2026-11,Sainsbury's,-17.65,DEBIT,Mercado,Card Payment,Revolut,11,2026
+2026-11-23,2026-11,SportsShoes,-67.98,DEBIT,Amazon,Card Payment,Revolut,11,2026
+2026-11-24,2026-11,Sainsbury's,-3.95,DEBIT,Mercado,Card Payment,Revolut,11,2026
+2026-11-24,2026-11,Pret A Manger,-5.75,DEBIT,Restaurante,Card Payment,Revolut,11,2026
+2026-11-24,2026-11,Transport for London,-8.9,DEBIT,Transporte,Card Payment,Revolut,11,2026
+2026-11-24,2026-11,itsu,-10.25,DEBIT,Restaurante,Card Payment,Revolut,11,2026
+2026-11-25,2026-11,Transport for London,-6.2,DEBIT,Transporte,Card Payment,Revolut,11,2026
+2026-11-25,2026-11,Bnw Food Limit,-9.59,DEBIT,Restaurante,Card Payment,Revolut,11,2026
+2026-11-25,2026-11,Northfield Farm Limited,-14.0,DEBIT,Mercado,Card Payment,Revolut,11,2026
+2026-11-25,2026-11,Boots,-19.8,DEBIT,Farmácia,Card Payment,Revolut,11,2026
+2026-11-26,2026-11,Sainsbury's,-2.75,DEBIT,Mercado,Card Payment,Revolut,11,2026
+2026-11-26,2026-11,Transport for London,-6.1,DEBIT,Transporte,Card Payment,Revolut,11,2026
+2026-11-26,2026-11,Samsung,-9.99,DEBIT,TV,Card Payment,Revolut,11,2026
+2026-11-27,2026-11,Transport for London,-6.2,DEBIT,Transporte,Card Payment,Revolut,11,2026
+2026-11-27,2026-11,Farmer J,-12.5,DEBIT,Restaurante,Card Payment,Revolut,11,2026
+2026-11-27,2026-11,Sainsbury's,-27.99,DEBIT,Mercado,Card Payment,Revolut,11,2026
+2026-11-28,2026-11,J&R Snack Shop,-2.5,DEBIT,Restaurante,Card Payment,Revolut,11,2026
+2026-11-28,2026-11,Transport for London,-4.95,DEBIT,Transporte,Card Payment,Revolut,11,2026
+2026-11-28,2026-11,Marks & Spencer,-5.75,DEBIT,Mercado,Card Payment,Revolut,11,2026
+2026-11-28,2026-11,Sainsbury's,-9.8,DEBIT,Mercado,Card Payment,Revolut,11,2026
+2026-11-28,2026-11,Walworth Pharmacy,-12.0,DEBIT,Farmácia,Card Payment,Revolut,11,2026
+2026-11-28,2026-11,London Doctors Clinic,-20.0,DEBIT,Consulta,Card Payment,Revolut,11,2026
+2026-11-28,2026-11,Marks & Spencer,-25.0,DEBIT,Mercado,Card Payment,Revolut,11,2026
+2026-11-28,2026-11,Marks & Spencer,-77.15,DEBIT,Mercado,Card Payment,Revolut,11,2026
+2026-11-29,2026-11,Transport for London,-6.6,DEBIT,Transporte,Card Payment,Revolut,11,2026
+2026-11-30,2026-11,GAIL's,-6.3,DEBIT,Restaurante,Card Payment,Revolut,11,2026
+2026-11-30,2026-11,Sainsbury's,-11.87,DEBIT,Mercado,Card Payment,Revolut,11,2026
+2026-11-30,2026-11,To Michele Messina,-15.0,DEBIT,Casa,Transfer,Revolut,11,2026
+2026-11-30,2026-11,GAIL's,-24.65,DEBIT,Restaurante,Card Payment,Revolut,11,2026
+2026-11-30,2026-11,Amazon,-39.33,DEBIT,Amazon,Card Payment,Revolut,11,2026
+2026-11-30,2026-11,To Michele Messina,-1598.0,DEBIT,Aluguel,Transfer,Revolut,11,2026
